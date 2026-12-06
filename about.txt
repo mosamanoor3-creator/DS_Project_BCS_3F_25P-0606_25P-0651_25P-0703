@@ -1,0 +1,27 @@
+======================================
+             MayDay-404
+      A Real-Time ATC Simulator
+======================================
+Developed By:
+  Team #     | Team Name
+  Student 1  |  25P-0606
+  Student 2  |  25P-0651
+  Student 3  |  25P-0703
+
+Course: CL2001 - Data Structures Lab
+Section: CS - 3
+Semester: Fall 2026
+
+--------------------------------------------------------
+MayDay-404 is a city-wide air emergency where multiple 
+flights are inbound. Hijackings, Cyber intrusions, 
+and Missing aircrafts are talk of the BitLand. A hostile 
+military jet enters the restricted airspace, off and on.
+
+You are the Chief Routing Officer (CRO) of BlackBox
+Airlines and you manage the airspace, dispatch 
+emergencies, find missing flights, survive 30 ticks, 
+and save the BitLand.
+
+Good luck, CRO.
+========================================================
